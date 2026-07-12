@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<style>
+  body { width: 240px; margin: 0; padding: 14px; font: 14px system-ui, sans-serif; background:#111827; color:#f3f4f6; }
+  h1 { font-size: 15px; margin: 0 0 10px; }
+  label { display:block; font-size:12px; color:#9ca3af; margin-bottom:4px; }
+  select, button { width: 100%; box-sizing: border-box; padding: 8px; border-radius: 8px; border:1px solid #374151; font-size:13px; }
+  select { background:#1f2937; color:#f3f4f6; margin-bottom:12px; }
+  button { border:none; color:#fff; cursor:pointer; margin-bottom:8px; font-weight:600; }
+  #run { background:#4f46e5; }
+  #toggle { background:#374151; }
+  #clear { background:#7f1d1d; }
+  .hint { font-size:11px; color:#6b7280; margin-top:6px; line-height:1.4; }
+</style>
+</head>
+<body>
+  <h1>🌐 Manga Translator</h1>
+  <label for="src">Source language</label>
+  <select id="src"></select>
+  <label for="lang">Translate into</label>
+  <select id="lang"></select>
+  <button id="run">Translate this page</button>
+  <button id="toggle">Show / hide</button>
+  <button id="clear">Clear</button>
+  <div class="hint">Tip: the floating buttons on the page do the same thing. First run downloads nothing — OCR is on-device.</div>
+  <script src="popup.js"></script>
+</body>
+</html>
